@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-28T13:14:01-05:00",
+ "generated": "2026-12-05T13:46:08-05:00",
  "rule": "Backtest de référence des signaux ES/NQ de l'indicateur TradingView.\n\nImplémentation barre par barre sur bougies 1 h, dans le MÊME ordre d'opérations\nque le moteur Pine (fonction `engine` de tradingview/GEX_Levels_ES_NQ.pine).\n\nRègle du signal « cassure validée + retest dans la tendance » :\n  - PDH / PDL : plus haut / plus bas de la séance cash de la veille\n    (bougies 1 h de 10h à 15h, heure de New York) ;\n  - tendance : clôture de la veille au-dessus (haussière) ou en dessous\n    (baissière) de la moyenne des 20 dernières clôtures ;\n  - cassure ACCEPTÉE : 2 clôtures 1 h consécutives au-delà du niveau, après\n    une clôture en deçà ;\n  - RETEST : une bougie revient toucher le niveau (à `tol` près) et clôture du\n    bon côté -> entrée à la clôture, uniquement dans le sens de la tendance ;\n  - stop : niveau -/+ stop_off ; objectif : 2R ; sortie forcée à 16h00 NY ;\n  - fenêtre de signal : bougies de 10h à 14h NY ; 1 signal maximum par jour ;\n  - frais : 0,5 pt ES / 2 pts NQ par aller-retour (slippage + commission).",
  "markets": {
   "ES": {
    "period": [
-    "2024-07-08",
-    "2026-11-27"
+    "2024-07-15",
+    "2026-12-04"
    ],
    "summary": {
-    "n": 33,
-    "win_rate": 66.7,
-    "expectancy_r": 0.356,
-    "total_r": 11.74,
-    "profit_factor": 2.38,
+    "n": 34,
+    "win_rate": 67.6,
+    "expectancy_r": 0.367,
+    "total_r": 12.48,
+    "profit_factor": 2.47,
     "max_drawdown_r": -2.39
    },
    "by_year": {
@@ -33,20 +33,20 @@
      "max_drawdown_r": -1.06
     },
     "2026": {
-     "n": 9,
-     "win_rate": 55.6,
-     "expectancy_r": 0.14,
-     "total_r": 1.26,
-     "profit_factor": 1.35,
+     "n": 10,
+     "win_rate": 60.0,
+     "expectancy_r": 0.2,
+     "total_r": 2.0,
+     "profit_factor": 1.56,
      "max_drawdown_r": -2.39
     }
    },
    "longs": {
-    "n": 27,
-    "win_rate": 63.0,
-    "expectancy_r": 0.254,
-    "total_r": 6.85,
-    "profit_factor": 1.92,
+    "n": 28,
+    "win_rate": 64.3,
+    "expectancy_r": 0.271,
+    "total_r": 7.59,
+    "profit_factor": 2.02,
     "max_drawdown_r": -2.39
    },
    "shorts": {
@@ -519,14 +519,28 @@
      "exit": 7661.0,
      "why": "clôture",
      "r": 0.417
+    },
+    {
+     "date": "2026-12-03",
+     "time": "13:00",
+     "side": 1,
+     "level": "PDL",
+     "level_px": 7396.0,
+     "entry": 7403.5,
+     "stop": 7390.0,
+     "target": 7430.5,
+     "risk": 13.5,
+     "exit": 7414.0,
+     "why": "clôture",
+     "r": 0.741
     }
    ],
    "open_trade": null
   },
   "NQ": {
    "period": [
-    "2024-07-08",
-    "2026-11-27"
+    "2024-07-15",
+    "2026-12-04"
    ],
    "summary": {
     "n": 15,
